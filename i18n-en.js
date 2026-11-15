@@ -1,0 +1,31 @@
+window.T={
+  locale:"en-US", none:"Not selected", dash:"—", selCountry:"Select country", backHome:"Back to home", homeHref:"index.html",
+  sending:"Sending…", processing:"Processing payment…", cont:"Continue", pay:"Reserve and pay", done:" (completed)", current:" (current step)",
+  mtFocus:"Muay Thai and gym",
+  camp:{immersion:"Immersion Camp",muaythai:"Muay Thai Camp"},
+  len:{"2":"2 weeks","5":"5 weeks"},
+  lod:{shared:"Shared room",private:"Private room"},
+  focus:{diet:"Healthy diet",gym:"Gym program",detox:"Detox",muscle:"Building muscle",custom:"Custom mix"},
+  card:"Card", cardEnding:" ending ", achLabel:"Bank transfer (ACH), account ending ",
+  thanks:function(n){return "Thank you, "+n+".";},
+  thanksMsg:function(e){return "We received your inquiry. Our team will reply to "+e+" shortly.";},
+  booked:function(n){return "You're booked, "+n+".";},
+  payRecv:function(a){return "Payment of "+a+" received.";},
+  achMsg:function(a){return "Your bank transfer of "+a+" has been initiated. ACH payments usually clear in 3 to 5 business days, and your spot is held while it processes.";},
+  follow:function(e){return " We will follow up at "+e+" with arrival details and what to pack.";},
+  keepRef:"Please keep your reference number.",
+  medNote:"Our medical team will follow up about your consultation request. Optional medical services are separate from your camp price.",
+  rows:{ref:"Reference",camp:"Camp",focus:"Focus",lodging:"Lodging",start:"Start date",startNote:" (we will confirm cohort dates)",total:"Total",paid:"Paid today",method:"Payment method",balance:"Balance",med:"Physician consultation",medYes:"Requested"},
+  usd:" USD", balDue:function(a){return a+" due 30 days before arrival";}, balNone:"None. Paid in full.",
+  err:{
+    "w-company":"Enter your company name.","w-name":"Enter your name.","w-email":"Enter a valid email address, like name@example.com.","w-interest":"Select what you are interested in.","w-msg":"Enter a short message.",
+    camp:"Select a camp.",length:"Select a program length.",focus:"Select a primary focus.",lodging:"Select a lodging option.",
+    "r-date":"Choose a preferred start date that is today or later.","r-name":"Enter your full name.","r-email":"Enter a valid email address, like name@example.com.",
+    "r-phone":"Enter a phone number with at least 7 digits.","r-ec":"Enter an emergency contact name.","r-ecp":"Enter an emergency contact phone with at least 7 digits.",
+    payamt:"Choose how much to pay today.",method:"Choose a payment method.",
+    "c-name":"Enter the name as it appears on the card.","c-num":"Enter a valid card number.","c-exp":"Enter a valid expiry date as MM/YY.","c-cvc":"Enter the 3 or 4 digit security code.",
+    "b-addr":"Enter your billing address.","b-city":"Enter your billing city.","b-zip":"Enter your postal code.","b-country":"Select your billing country.",
+    "k-name":"Enter the account holder name.","k-route":"Enter a valid 9 digit routing number.","k-acct":"Enter an account number of 4 to 17 digits.","k-acct2":"Account numbers do not match.","k-type":"Select checking or savings.","k-auth":"Authorize the bank debit to continue.",
+    "a-age":"Confirm that you are 18 or older and in good health.","a-phone":"Confirm that you understand the no-phone policy.","a-med":"Confirm that you will check with your doctor if you have a medical condition."
+  }
+};

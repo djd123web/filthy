@@ -1,0 +1,32 @@
+window.T={
+  locale:"es", none:"Sin seleccionar", dash:"—", selCountry:"Seleccione un país", backHome:"Volver al inicio", homeHref:"index.html",
+  sending:"Enviando…", processing:"Procesando el pago…", cont:"Continuar", pay:"Reservar y pagar", done:" (completado)", current:" (paso actual)",
+  mtFocus:"Muay Thai y gimnasio",
+  camp:{immersion:"Campamento de Inmersión",muaythai:"Campamento de Muay Thai"},
+  len:{"2":"2 semanas","5":"5 semanas"},
+  lod:{shared:"Habitación compartida",private:"Habitación privada"},
+  focus:{diet:"Alimentación saludable",gym:"Programa de gimnasio",detox:"Desintoxicación",muscle:"Ganar músculo",custom:"Combinación personalizada"},
+  card:"Tarjeta", cardEnding:" terminada en ", achLabel:"Transferencia bancaria (ACH), cuenta terminada en ",
+  thanks:function(n){return "Gracias, "+n+".";},
+  thanksMsg:function(e){return "Recibimos su consulta. Nuestro equipo le responderá a "+e+" muy pronto.";},
+  booked:function(n){return "Su reserva está lista, "+n+".";},
+  payRecv:function(a){return "Pago de "+a+" recibido.";},
+  achMsg:function(a){return "Su transferencia bancaria de "+a+" fue iniciada. Los pagos ACH suelen acreditarse en 3 a 5 días hábiles, y su lugar queda reservado mientras se procesa.";},
+  follow:function(e){return " Nos comunicaremos con usted a "+e+" con los detalles de llegada y qué llevar.";},
+  keepRef:"Conserve su número de referencia.",
+  medNote:"Nuestro equipo médico le dará seguimiento a su solicitud de consulta. Los servicios médicos opcionales se cobran aparte del precio del campamento.",
+  rows:{ref:"Referencia",camp:"Campamento",focus:"Enfoque",lodging:"Alojamiento",start:"Fecha de inicio",startNote:" (confirmaremos las fechas del grupo)",total:"Total",paid:"Pagado hoy",method:"Método de pago",balance:"Saldo",med:"Consulta médica",medYes:"Solicitada"},
+  usd:" USD", balDue:function(a){return a+" a pagar 30 días antes de la llegada";}, balNone:"Ninguno. Pagado en su totalidad.",
+  countries:["Argentina","Australia","Austria","Bahamas","Bélgica","Brasil","Canadá","Chile","China","Colombia","Costa Rica","Chequia","Dinamarca","República Dominicana","Ecuador","Egipto","El Salvador","Finlandia","Francia","Alemania","Ghana","Grecia","Guatemala","Honduras","Hong Kong","Hungría","India","Indonesia","Irlanda","Israel","Italia","Jamaica","Japón","Kenia","Malasia","México","Países Bajos","Nueva Zelanda","Nigeria","Noruega","Panamá","Paraguay","Perú","Filipinas","Polonia","Portugal","Puerto Rico","Catar","Rumania","Arabia Saudita","Singapur","Sudáfrica","Corea del Sur","España","Suecia","Suiza","Taiwán","Tailandia","Trinidad y Tobago","Turquía","Emiratos Árabes Unidos","Reino Unido","Estados Unidos","Uruguay","Venezuela","Vietnam","Otro"],
+  err:{
+    "w-company":"Ingrese el nombre de su empresa.","w-name":"Ingrese su nombre.","w-email":"Ingrese un correo válido, como nombre@ejemplo.com.","w-interest":"Seleccione qué le interesa.","w-msg":"Escriba un mensaje breve.",
+    camp:"Seleccione un campamento.",length:"Seleccione la duración del programa.",focus:"Seleccione un enfoque principal.",lodging:"Seleccione un tipo de alojamiento.",
+    "r-date":"Elija una fecha de inicio que sea hoy o posterior.","r-name":"Ingrese su nombre completo.","r-email":"Ingrese un correo válido, como nombre@ejemplo.com.",
+    "r-phone":"Ingrese un teléfono con al menos 7 dígitos.","r-ec":"Ingrese el nombre de un contacto de emergencia.","r-ecp":"Ingrese un teléfono de emergencia con al menos 7 dígitos.",
+    payamt:"Elija cuánto pagar hoy.",method:"Elija un método de pago.",
+    "c-name":"Ingrese el nombre tal como aparece en la tarjeta.","c-num":"Ingrese un número de tarjeta válido.","c-exp":"Ingrese una fecha de vencimiento válida (MM/AA).","c-cvc":"Ingrese el código de seguridad de 3 o 4 dígitos.",
+    "b-addr":"Ingrese su dirección de facturación.","b-city":"Ingrese su ciudad de facturación.","b-zip":"Ingrese su código postal.","b-country":"Seleccione su país de facturación.",
+    "k-name":"Ingrese el nombre del titular de la cuenta.","k-route":"Ingrese un número de ruta de 9 dígitos válido.","k-acct":"Ingrese un número de cuenta de 4 a 17 dígitos.","k-acct2":"Los números de cuenta no coinciden.","k-type":"Seleccione cuenta corriente o de ahorros.","k-auth":"Autorice el débito bancario para continuar.",
+    "a-age":"Confirme que es mayor de 18 años y goza de buena salud.","a-phone":"Confirme que entiende la política de no usar teléfonos.","a-med":"Confirme que consultará a su médico si tiene alguna condición médica."
+  }
+};
